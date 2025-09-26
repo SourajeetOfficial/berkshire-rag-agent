@@ -1,0 +1,39 @@
+{
+  "name": "berkshire-rag-agent",
+  "version": "1.0.0",
+  "description": "Berkshire Hathaway RAG Agent built with Mastra",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "mastra dev",
+    "build": "mastra build", 
+    "start": "mastra start",
+    "process-docs": "tsx src/scripts/process-documents.ts",
+    "setup-db": "tsx src/scripts/setup-database.ts"
+  },
+  "keywords": ["ai", "rag", "berkshire", "investment", "mastra"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^1.0.0",
+    "@mastra/core": "^0.18.0",
+    "@mastra/libsql": "^0.14.3",
+    "@mastra/loggers": "^0.10.13",
+    "@mastra/memory": "^0.15.3",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.11.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/pg": "^8.10.9",
+    "mastra": "^0.13.2",
+    "tsx": "^4.6.2",
+    "typescript": "^5.9.2"
+  }
+}
